@@ -32,20 +32,28 @@ class _ProfilPageState extends State<ProfilPage> {
       kelas: 'TIF K 24A',
       email: 'fitriilyn68@gmail.com',
       telepon: '0815-3634-3368',
-      fotoUrl:
-          'https://ui-avatars.com/api/?name=Fitri+Liyani&background=F48FB1&color=fff&size=256',
+      fotoUrl: 'assets/images/fitri.jpg',
       status: StatusMahasiswa.aktif,
       hobi: [
-        'UI/UX Design',
-        'Coding Flutter',
-        'Desain Grafis Canva',
+        'Membaca',
+        'Menulis',
+        'Desain Grafis & UI/UX',
+        'Organisasi & Event',
         'Kustomisasi Desktop',
       ],
       skill: [
-        Skill(nama: 'Flutter & Dart', kategori: 'Mobile', tingkat: 0.85),
-        Skill(nama: 'Java & JavaFX', kategori: 'Desktop', tingkat: 0.80),
-        Skill(nama: 'PHP & MySQL', kategori: 'Web & DB', tingkat: 0.82),
-        Skill(nama: 'UI/UX & Canva', kategori: 'Design', tingkat: 0.90),
+        Skill(nama: 'Desain Grafis (Canva)', kategori: 'Design', tingkat: 0.88),
+        Skill(nama: 'UI/UX Prototyping', kategori: 'Design', tingkat: 0.80),
+        Skill(
+            nama: 'Pengolahan Data & Office',
+            kategori: 'Data & Admin',
+            tingkat: 0.78),
+        Skill(nama: 'HTML, CSS & PHP Dasar', kategori: 'Web Dev', tingkat: 0.75),
+        Skill(nama: 'Flutter & Mobile Dasar', kategori: 'Mobile', tingkat: 0.72),
+        Skill(
+            nama: 'Manajemen Acara & Tim',
+            kategori: 'Soft Skill',
+            tingkat: 0.85),
       ],
     );
   }
@@ -260,7 +268,7 @@ class _ProfilPageState extends State<ProfilPage> {
                     radius: 48,
                     backgroundColor: Colors.white,
                     child: ClipOval(
-                      child: Image.network(
+                      child: Image.asset(
                         mahasiswa.fotoUrl,
                         width: 90,
                         height: 90,
