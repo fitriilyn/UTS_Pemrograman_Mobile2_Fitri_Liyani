@@ -9,7 +9,7 @@ Aplikasi mobile *single page app* berbasis **Flutter** yang menampilkan profil p
 * **NIM:** 24552011166
 * **Kelas:** TIF K 24A
 * **Program Studi:** Teknik Informatika – Universitas Teknologi Bandung
-* **Mata Kuliah:** Pemrograman Mobile 2 (3 SKS)
+* **Mata Kuliah:** Pemrograman Mobile 2 
 * **Dosen Pengampu:** Erryck Norrys, S.Kom.
 
 ---
